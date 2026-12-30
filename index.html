@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cultura Matera · Mates, yerba y accesorios</title>
+<meta name="claude:search" content="Catálogo online de Cultura Matera: mates, yerba, bombillas, termos, accesorios y combos con precios en pesos argentinos. Permite buscar, filtrar, ver fichas con galería y consultar por WhatsApp. Estilo editorial en tonos cuero y arena.">
+<meta name="description" content="Catálogo de mates, yerba, bombillas, termos y accesorios. Precios visibles y consultas por WhatsApp.">
+<meta name="theme-color" content="#EDE5D8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%234A3328'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23C6A77B' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button class="saltar" type="button" data-accion="saltar">Saltar al contenido</button>
+
+<header class="encabezado">
+  <div class="encabezado__barra contenedor">
+    <button class="icono solo-movil" type="button" data-accion="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg>
+    </button>
+    <a class="marca" href="#inicio" data-marca></a>
+    <nav class="menu" id="menu" aria-label="Principal" data-nav></nav>
+    <form class="buscador" role="search" id="buscador">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input type="search" id="q" placeholder="Buscar…" aria-label="Buscar productos" autocomplete="off" enterkeyhint="search">
+    </form>
+    <button class="icono solo-movil" type="button" data-accion="buscar" aria-label="Buscar" aria-expanded="false" aria-controls="buscador">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    </button>
+    <a class="icono" href="#admin" aria-label="Administración">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.55 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.88 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1.11 1.7 1.7 0 0 0-.34-1.88l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.88.34H9a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.88-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.88V9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="pie" id="pie"></footer>
+
+<a class="flotante" id="flotante" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"></a>
+
+<dialog class="hoja" id="hoja-filtros" aria-labelledby="hoja-titulo">
+  <div class="hoja__cabecera">
+    <h2 id="hoja-titulo">Filtros</h2>
+    <button class="icono" type="button" data-accion="cerrar-hoja" aria-label="Cerrar filtros"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="hoja__cuerpo" id="hoja-cuerpo"></div>
+  <div class="hoja__pie">
+    <button class="btn btn--linea" type="button" data-accion="limpiar">Limpiar</button>
+    <button class="btn" type="button" data-accion="cerrar-hoja" id="hoja-ver">Ver productos</button>
+  </div>
+</dialog>
+
+<dialog class="visor" id="visor" aria-label="Fotografías ampliadas">
+  <button class="icono visor__cerrar" type="button" data-accion="cerrar-visor" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div id="visor-cuerpo"></div>
+</dialog>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:2rem">Este catálogo necesita JavaScript para mostrar los productos.</p></noscript>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
